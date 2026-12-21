@@ -1,4 +1,4 @@
-# NitroPack 怎么用？2026 保姆级 WordPress 加速实操教程
+# NitroPack 怎么用？2027 保姆级 WordPress 加速实操教程
 
 > 我们花了几个月时间，在一批 WordPress 站点上把缓存插件从 WP Rocket 换成了 NitroPack。先说结论：**对新手来说 NitroPack 的安装和配置明显更简单，而且免费版的提速效果基本能媲美付费版 WP Rocket。** 下面这套流程照着做，半小时内就能跑起来。
 
